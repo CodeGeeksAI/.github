@@ -47,7 +47,7 @@ Tabletop Assistant is an online AI-powered tool that helps gamers find accurate 
 
 ## 📢 Explore Our Work
 
-- 📝 Read our [blog](https://codegeeksai.github.io/it/)
+- 📝 Read our [blog](https://blog.codegeeks.ai/it/)
 - 🌐 Visit [Tabletop Assistant](https://tabletopassistant.com/)
 - 💻 Explore our projects on [GitHub](https://github.com/CodeGeeksAI)
 
